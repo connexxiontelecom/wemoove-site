@@ -38,14 +38,14 @@ export const about = {
     beats: [
       {
         label: "The problem",
-        title: "Moving around every day was exhausting.",
-        body: "Struggling for vehicles at bus stops and waiting a long time for a convenient ride wore down the developers at Connexxion Group and many of our staff. It soon became clear this was a challenge faced by many Nigerians.",
+        title: "Moving around every day is exhausting.",
+        body: "Struggling for a vehicle at the bus stop and waiting ages for a convenient ride is a daily reality for millions of Nigerians. We know, because our own developers and staff at Connexxion Group lived it first.",
         icon: "user",
       },
       {
-        label: "What we heard",
-        title: "Commuters told us they didn't feel safe.",
-        body: "When we spoke to commuters at bus stops and in traffic, the same stories kept coming up: phones and valuables lost in transit with no way to get them back, and worse, robbery, kidnapping and assault on public transport.",
+        label: "What we hear",
+        title: "Commuters don't feel safe.",
+        body: "Talk to commuters at bus stops or in traffic and the same stories come up: phones and valuables lost in transit with no way to get them back, and worse, robbery, kidnapping and assault on public transport.",
         icon: "chat",
       },
       {
