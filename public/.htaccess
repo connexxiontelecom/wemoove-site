@@ -19,6 +19,8 @@ ErrorDocument 404 /404.html
 
   # Shared trip links: /track/{token} serves the one track page (the address stays the same),
   # which reads the token and shows the live tracker.
+  # The -f check stops a loop: Apache re-runs these rules on track/index.html itself.
+  RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^track/[^/]+/?$ /track/index.html [L]
 
   # Pages live in folders (about/index.html): add the trailing slash, e.g. /about -> /about/
