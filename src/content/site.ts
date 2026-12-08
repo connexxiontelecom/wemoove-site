@@ -60,8 +60,7 @@ export const site = {
     { label: "About", href: "/about" },
   ] satisfies NavLink[],
 
-  /** "Get the app" buttons open the store for the visitor's device (see GetAppLink). */
-  getApp: { label: "Get the app" },
+  getApp: { label: "Get the app", href: "/#download" },
 
   footer: {
     blurb: "Ride solo, or tag along and pay less. Safe, convenient ride sharing, made in Nigeria.",

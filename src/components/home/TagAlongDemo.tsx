@@ -1,6 +1,5 @@
 "use client";
 
-import { useStoreUrl } from "@/components/ui/GetAppLink";
 import {
   AnimatePresence,
   animate,
@@ -589,7 +588,6 @@ export function TagAlongDemo({
 }: TagAlongDemoProps) {
   const reduceMotion = useReducedMotion();
   const settled = variant === "settled";
-  const storeUrl = useStoreUrl();
   const clock = useMotionValue(
     reduceMotion ? STILL_AT : settled ? DRIVE.start : 0,
   );
@@ -680,10 +678,8 @@ export function TagAlongDemo({
 
   return (
     <a
-      href={storeUrl}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`${demo.linkLabel} (opens the app store in a new tab). ${demo.preview}`}
+      href="#download"
+      aria-label={`${demo.linkLabel}. ${demo.preview}`}
       className="group relative flex shrink-0 items-start justify-center gap-5 rounded-[48px] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand lg:origin-center lg:scale-[0.8] lg:gap-4 xl:scale-100"
     >
       {/* Small phones: one phone that cuts between the rider's and the driver's app */}

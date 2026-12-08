@@ -1,6 +1,5 @@
 "use client";
 
-import { GetAppLink } from "@/components/ui/GetAppLink";
 import { AnimatePresence, m } from "framer-motion";
 import type { ReactNode } from "react";
 import { Card } from "@/components/ui/Card";
@@ -120,10 +119,13 @@ export function RideChooser({ mode, onModeChange, header, headingLevel: Heading 
         </AnimatePresence>
       </div>
 
-      <GetAppLink className="mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.98]">
+      <a
+        href="#download"
+        className="mt-4 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.98]"
+      >
         {mode === "solo" ? copy.ctaSolo : copy.ctaShared}
         <Icon name="arrowRight" className="h-4 w-4" />
-      </GetAppLink>
+      </a>
       <p className="mt-3 text-center text-sm text-muted">{copy.fareNote}</p>
     </Card>
   );

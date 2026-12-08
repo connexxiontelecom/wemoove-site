@@ -1,11 +1,11 @@
 "use client";
 
-import { GetAppLink } from "@/components/ui/GetAppLink";
 import { AnimatePresence, m } from "framer-motion";
 import Image from "next/image";
 import { SectionLink } from "@/components/ui/SectionLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { ButtonLink } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { site } from "@/content/site";
 
@@ -105,7 +105,7 @@ export function Navbar() {
         </ul>
 
         <div className="hidden sm:block lg:ml-4">
-          <GetAppLink className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 font-semibold transition-[color,background-color,scale] duration-200 active:scale-[0.97] bg-brand text-ink hover:bg-brand-strong">{site.getApp.label}</GetAppLink>
+          <ButtonLink href={site.getApp.href}>{site.getApp.label}</ButtonLink>
         </div>
 
         <button
@@ -179,9 +179,13 @@ export function Navbar() {
                 </li>
               ))}
             </ul>
-            <GetAppLink onClick={close} className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full px-6 font-semibold transition-[color,background-color,scale] duration-200 active:scale-[0.97] bg-brand text-ink hover:bg-brand-strong mt-8 min-h-12 w-full text-lg">
+            <ButtonLink
+              href={site.getApp.href}
+              onClick={close}
+              className="mt-8 min-h-12 w-full text-lg"
+            >
               {site.getApp.label}
-            </GetAppLink>
+            </ButtonLink>
             <div className="mt-8 space-y-1 text-muted">
               <a
                 href={`mailto:${site.contact.email}`}

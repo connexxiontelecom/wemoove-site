@@ -1,6 +1,5 @@
 "use client";
 
-import { GetAppLink } from "@/components/ui/GetAppLink";
 import { AnimatePresence, m } from "framer-motion";
 import { useState } from "react";
 import { RideModeScene } from "@/components/illustrations/RideModeScene";
@@ -112,11 +111,14 @@ export function RideModes() {
               </tbody>
             </table>
 
-            <GetAppLink className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]">
+            <a
+              href="#download"
+              className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]"
+            >
               {rideModes.cta}
               <span className="sr-only"> to ride {NAMES[pick]}</span>
               <Icon name="arrowRight" className="h-4 w-4" />
-            </GetAppLink>
+            </a>
           </div>
         </div>
       </div>
