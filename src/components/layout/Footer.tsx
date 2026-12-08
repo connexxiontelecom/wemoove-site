@@ -15,7 +15,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 lg:px-8">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-12">
           <div className="col-span-2 lg:col-span-3">
-            <Image src="/brand/01_Logo/Horizontal/WeMoove_Logo_Horizontal_Reversed.svg" alt="WeMoove" width={1046} height={386} unoptimized className="h-16 w-auto" />
+            <Image src="/brand/new/WeMoove_Logo_Primary_Reversed.png" alt="WeMoove" width={480} height={84} unoptimized className="h-9 w-auto" />
             <p className="mt-4 max-w-xs">{site.footer.blurb}</p>
           </div>
 

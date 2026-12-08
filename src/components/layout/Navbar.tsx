@@ -68,14 +68,14 @@ export function Navbar() {
           onClick={close}
         >
           <Image
-            src="/brand/01_Logo/Horizontal/WeMoove_Logo_Horizontal_Color.svg"
+            src="/brand/new/WeMoove_Logo_Primary.png"
             alt="WeMoove home"
-            width={1046}
-            height={386}
+            width={480}
+            height={84}
             unoptimized
             preload
             fetchPriority="high"
-            className="h-14 w-auto"
+            className="h-8 w-auto sm:h-9"
           />
         </SectionLink>
 

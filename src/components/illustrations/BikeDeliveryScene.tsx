@@ -8,7 +8,7 @@ export function BikeDeliveryScene() {
       {/* Delivery box */}
       <rect x="92" y="122" width="88" height="74" rx="8" className="fill-brand stroke-ink" strokeWidth={3} />
       <rect x="92" y="122" width="88" height="16" rx="6" className="fill-ink" opacity={0.12} />
-      <image href="/brand/01_Logo/Horizontal/WeMoove_Logo_Horizontal_Black.svg" x="99" y="146" width="74" height="27" />
+      <image href="/brand/new/WeMoove_Logo_Primary_Black.png" x="99" y="153" width="74" height="13" />
       <rect x="120" y="196" width="34" height="10" className="fill-ink" />
 
       {/* Bike frame */}

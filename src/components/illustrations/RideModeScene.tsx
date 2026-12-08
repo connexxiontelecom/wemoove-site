@@ -74,7 +74,7 @@ export function RideModeScene({ mode, active, youLabel }: RideModeSceneProps) {
         <rect x="16" y="72" width="22" height="10" rx="4" className="fill-pin" />
         <rect x="162" y="72" width="22" height="10" rx="4" className="fill-pin" />
         <rect x="72" y="82" width="56" height="16" rx="5" className="fill-white stroke-ink" strokeWidth={1.5} />
-        <image href="/brand/01_Logo/Horizontal/WeMoove_Logo_Horizontal_Color.svg" x="80" y="83" width="40" height="14" />
+        <image href="/brand/new/WeMoove_Logo_Primary.png" x="76" y="85.5" width="48" height="8.4" />
       </m.g>
 
       {/* "You" tag */}
