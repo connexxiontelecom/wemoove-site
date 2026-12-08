@@ -17,6 +17,10 @@ ErrorDocument 404 /404.html
   # Safety is split into passengers and drivers (temporary, like the server build's redirect).
   RewriteRule ^safety/?$ /safety/passengers/ [R=302,L]
 
+  # Shared trip links: /track/{token} serves the one track page (the address stays the same),
+  # which reads the token and shows the live tracker.
+  RewriteRule ^track/[^/]+/?$ /track/index.html [L]
+
   # Pages live in folders (about/index.html): add the trailing slash, e.g. /about -> /about/
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^(.*[^/])$ /$1/ [R=301,L]

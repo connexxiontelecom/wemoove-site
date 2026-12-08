@@ -28,7 +28,7 @@ const nextConfig: NextConfig = {
   },
   // Every other URL from the Express site is kept as-is. Add a permanent redirect here if one changes.
   // Not available in a static export: public/.htaccess does the same redirect there.
-  ...(staticExport ? {} : { redirects }),
+  ...(staticExport ? {} : { redirects, rewrites }),
 };
 
 async function redirects() {
@@ -36,6 +36,14 @@ async function redirects() {
     // Safety is split into /safety/passengers and /safety/drivers. Temporary (307), so /safety
     // can become an overview page later without browsers having cached the redirect.
     { source: "/safety", destination: "/safety/passengers", permanent: false },
+  ];
+}
+
+async function rewrites() {
+  return [
+    // Shared trip links: every /track/{token} serves the one /track page, which reads the token
+    // in the browser. public/.htaccess does the same on the static host.
+    { source: "/track/:token", destination: "/track" },
   ];
 }
 

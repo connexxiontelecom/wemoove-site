@@ -33,6 +33,15 @@ answering instead of Apache.
 What the static export can't do: on-the-fly image resizing (images are served as-is) and server
 redirects (done in `.htaccess` instead). The footer year is set at build time, so rebuild each January.
 
+## Shared trip links (`/track/{token}`)
+
+The app shares trips as `https://wemooveinc.com/track/{token}`. All of these links serve the one
+`/track` page (a rewrite in `next.config.ts`, or `public/.htaccess` on cPanel), so the address stays on
+wemooveinc.com. The page shows our navbar, safety numbers and app badges around the backoffice's live
+tracker, loaded in an iframe. The tracker's address is set at build time with `NEXT_PUBLIC_TRACK_URL`
+(default: `https://staging-backoffice.wemooveinc.com/track`); switch it to the production backoffice
+when that's live. Copy is in `src/content/track.ts`.
+
 `npm run build` still makes the Node.js server build (`.next/standalone/`, start with `node server.js`),
 used by Vercel and by any host with Node 20.9+.
 
