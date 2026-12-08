@@ -39,11 +39,11 @@ export type SafetyFeature = { title: string; body: string; icon: IconName };
 export const home = {
   meta: {
     description:
-      "Ride sharing in Abuja with WeMoove. Book a car to yourself, or tag along with riders going your way and pay less. Safe, convenient and affordable.",
+      "Ride sharing in Nigeria with WeMoove. Book a car to yourself, or tag along with riders going your way and pay less. Safe, convenient and affordable.",
   },
 
   hero: {
-    eyebrow: "Live in Abuja · more cities soon",
+    eyebrow: "Ride sharing, made in Nigeria",
     titleStart: "Ride solo, or Tag along and",
     titleEnd: "pay less.",
     subtitle:
@@ -67,7 +67,7 @@ export const home = {
       ctaSolo: "Get the app to ride Solo",
       ctaShared: "Get the app to Tag along",
       fareNote: "You always see your fare in the app before you confirm.",
-      mapLabel: "Trips across Abuja",
+      mapLabel: "Trips around town",
     },
     /**
      * Tag along demo on two phones (desktop), following the app's Figma screens: the rider browses
@@ -230,7 +230,7 @@ export const home = {
   moreWays: {
     eyebrow: "More ways to move",
     title: "One app for every trip, and every parcel.",
-    body: "From everyday rides to a little extra comfort, WeMoove gets you there, and gets your things across Abuja too.",
+    body: "From everyday rides to a little extra comfort, WeMoove gets you there, and gets your things across town too.",
     cta: "Get the app",
     comingNext: {
       label: "Coming next",
@@ -245,11 +245,11 @@ export const home = {
         icon: "car",
         short: "Everyday rides, Solo or Shared",
         tagline: "Your everyday ride, your way.",
-        body: "Our everyday ride around Abuja. Have the car to yourself with Solo, or book a seat on a shared ride heading your way and pay less.",
+        body: "Our everyday ride around town. Have the car to yourself with Solo, or book a seat on a shared ride heading your way and pay less.",
         points: ["Ride Solo, or go Shared and pay less", "Verified drivers on every trip", "Fare shown before you book"],
         scene: "standard",
         photo: "/assets/img/services/standard.jpg",
-        photoAlt: "A smiling driver with his arm on the open window of a silver Toyota Corolla on a tree-lined street in Abuja",
+        photoAlt: "A smiling driver with his arm on the open window of a silver Toyota Corolla on a tree-lined street",
       },
       {
         id: "executive",
@@ -262,7 +262,7 @@ export const home = {
         points: ["Our most premium cars", "Great for meetings, events and airport trips", "Booked in the same app, fare shown upfront"],
         scene: "executive",
         photo: "/assets/img/services/executive.jpg",
-        photoAlt: "A smiling man in a suit driving a large black luxury sedan along a palm-lined avenue in Abuja at golden hour",
+        photoAlt: "A smiling man in a suit driving a large black luxury sedan along a palm-lined avenue at golden hour",
       },
       {
         id: "premium",
@@ -275,7 +275,7 @@ export const home = {
         points: ["More comfortable cars", "Ideal for everyday trips that matter", "Fare shown before you book"],
         scene: "premium",
         photo: "/assets/img/services/premium.jpg",
-        photoAlt: "A smiling man in a suit at the wheel of a clean black sedan on a palm-lined street in Abuja",
+        photoAlt: "A smiling man in a suit at the wheel of a clean black sedan on a palm-lined street",
       },
       {
         id: "bike",
@@ -283,12 +283,12 @@ export const home = {
         kind: "Delivery",
         icon: "bike",
         short: "Small parcels, fast",
-        tagline: "Small parcels, moving fast across Abuja.",
+        tagline: "Small parcels, moving fast across town.",
         body: "Documents, food and small packages, picked up by a WeMoove rider and taken straight to the door.",
         points: ["For documents, food and small packages", "Picked up by a WeMoove rider", "Follow your delivery in the app"],
         scene: "bike",
         photo: "/assets/img/services/bike-delivery-v3.jpg",
-        photoAlt: "A smiling WeMoove rider in an amber WeMoove vest and helmet on a motorbike with a WeMoove delivery box, on a street in Abuja",
+        photoAlt: "A smiling WeMoove rider in an amber WeMoove vest and helmet on a motorbike with a WeMoove delivery box, on a street",
       },
       {
         id: "truck",
@@ -358,7 +358,7 @@ export const home = {
     cta: "How to start driving",
     photo: {
       src: "/assets/img/services/standard.jpg",
-      alt: "A smiling driver leaning out of the window of a silver Toyota Corolla on a tree-lined street in Abuja",
+      alt: "A smiling driver leaning out of the window of a silver Toyota Corolla on a tree-lined street",
     },
     startTitle: "Start in 3 steps",
     startSteps: ["Switch to driver mode", "Add your car", "Get verified and go online"],
@@ -367,7 +367,7 @@ export const home = {
 
   download: {
     title: "Your next ride is one tap away.",
-    body: "Download WeMoove and ride Solo or Shared across Abuja.",
+    body: "Download WeMoove and ride Solo or Shared, wherever you're headed.",
     screenshot: {
       src: "/assets/img/app/pick-route.png",
       alt: "Picking a pickup and drop-off location in the WeMoove app",

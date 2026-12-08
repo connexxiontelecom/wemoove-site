@@ -5,17 +5,17 @@ export const ride = {
   pageName: "Ride with WeMoove",
   meta: {
     description:
-      "Book a ride across Abuja with WeMoove. Choose Standard, Premium or Executive, ride Solo or Shared, and see your fare before you book.",
+      "Book a ride with WeMoove. Choose Standard, Premium or Executive, ride Solo or Shared, and see your fare before you book.",
   },
 
   hero: {
     eyebrow: "Ride",
-    title: "Get there your way, across Abuja.",
+    title: "Get there your way, every day.",
     body: "Have the car to yourself, tag along with riders heading your way and pay less, or step up to Premium or Executive. You always see the price before you ride.",
     secondary: { label: "Solo or Shared?", href: "#plan" },
     photo: {
       src: "/assets/img/services/standard.jpg",
-      alt: "A smiling WeMoove driver with his arm on the open window of a silver Toyota Corolla on a tree-lined street in Abuja",
+      alt: "A smiling WeMoove driver with his arm on the open window of a silver Toyota Corolla on a tree-lined street",
     },
     chips: [
       { label: "Price agreed in the app", icon: "wallet" },
@@ -72,7 +72,7 @@ export const ride = {
       },
       {
         q: "Where does WeMoove operate?",
-        a: "We're launching in Abuja, covering areas including Wuse, Maitama, Garki, CBD, Gwarinpa, Lugbe, Jabi, Kubwa and Asokoro.",
+        a: "WeMoove is growing city by city across Nigeria. Open the app to see the rides available where you are.",
       },
     ] satisfies Faq[],
   },

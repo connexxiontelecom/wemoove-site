@@ -17,7 +17,7 @@ export const site = {
   name: "WeMoove",
   tagline: "Convenient & Safe Ride Sharing",
   description:
-    "WeMoove is a safe, convenient ride sharing app in Abuja. Book a car to yourself, or tag along with riders going your way and pay less.",
+    "WeMoove is a safe, convenient ride sharing app made in Nigeria. Book a car to yourself, or tag along with riders going your way and pay less.",
   // NEXT_PUBLIC_SITE_URL wins (set it on cPanel). On Vercel previews, fall back to the deployment's own URL.
   url:
     process.env.NEXT_PUBLIC_SITE_URL ??
@@ -63,7 +63,7 @@ export const site = {
   getApp: { label: "Get the app", href: "/#download" },
 
   footer: {
-    blurb: "Ride solo, or tag along and pay less. Safe, convenient ride sharing across Abuja.",
+    blurb: "Ride solo, or tag along and pay less. Safe, convenient ride sharing, made in Nigeria.",
     columns: [
       {
         title: "Company",

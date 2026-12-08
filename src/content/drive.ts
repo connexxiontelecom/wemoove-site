@@ -14,13 +14,13 @@ export const drive = {
   pageName: "Drive with WeMoove",
   meta: {
     description:
-      "Drive with WeMoove in Abuja. Go online when it suits you, get Solo and Shared trip requests nearby, and agree every fare in the app. Sign up in the app.",
+      "Drive with WeMoove in Nigeria. Go online when it suits you, get Solo and Shared trip requests nearby, and agree every fare in the app. Sign up in the app.",
   },
 
   hero: {
     eyebrow: "Drive & Earn",
     title: "Your car. Your hours. Your income.",
-    body: "Turn the trips you already make into income. Go online when it suits you and get Solo and Shared requests across Abuja.",
+    body: "Turn the trips you already make into income. Go online when it suits you and get Solo and Shared requests nearby.",
     secondary: { label: "Estimate your earnings", href: "#earnings" },
     photo: {
       src: "/assets/img/photos/bg-1.jpg",

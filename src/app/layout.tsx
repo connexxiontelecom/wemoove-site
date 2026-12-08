@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Ride Finding",
     "Find Ride",
     "Transport Company",
-    "Abuja",
+    "Nigeria",
   ],
   authors: [{ name: site.company }],
   openGraph: {

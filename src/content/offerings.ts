@@ -34,7 +34,7 @@ export const offerings = {
   hero: {
     eyebrow: "Our offerings",
     title: "One app for every trip, every parcel and every driver.",
-    body: "Book a ride, send something across Abuja, or earn with your car. Here's everything you can do on WeMoove today, and what's coming next.",
+    body: "Book a ride, send something across town, or earn with your car. Here's everything you can do on WeMoove today, and what's coming next.",
   },
 
   tiles: [
@@ -45,7 +45,7 @@ export const offerings = {
       body: "Book from where you are instead of struggling for a ride. Ride Solo with the car to yourself, go Shared and pay less, or step up to Premium or Executive.",
       tags: ["Standard: Solo or Shared", "Premium", "Executive"],
       photo: "/assets/img/services/standard.jpg",
-      photoAlt: "A WeMoove driver in a silver Toyota Corolla on a tree-lined street in Abuja",
+      photoAlt: "A WeMoove driver in a silver Toyota Corolla on a tree-lined street",
       href: "/ride",
       linkLabel: "Explore rides",
     },
@@ -127,6 +127,6 @@ export const offerings = {
 
   cta: {
     title: "Everything's in one app.",
-    body: "Download WeMoove to ride, send and earn across Abuja.",
+    body: "Download WeMoove to ride, send and earn.",
   },
 } as const;

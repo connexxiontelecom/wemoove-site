@@ -22,13 +22,13 @@ export const careers = {
   pageName: "Careers",
   meta: {
     description:
-      "Work at WeMoove and help Abuja move better. Learn what it's like to build safe, convenient ride sharing, see open roles, and send us your CV.",
+      "Work at WeMoove and help Nigeria move better. Learn what it's like to build safe, convenient ride sharing, see open roles, and send us your CV.",
   },
 
   hero: {
     eyebrow: "Careers at WeMoove",
-    title: "Help Abuja move better.",
-    body: "We're building a safer, simpler way for people to get around and earn, starting in Abuja. If that sounds like work you'd care about, we'd love to hear from you.",
+    title: "Help Nigeria move better.",
+    body: "We're building a safer, simpler way for people to get around and earn, and we're just getting started. If that sounds like work you'd care about, we'd love to hear from you.",
     primary: { label: "See open roles", href: "#roles" },
     secondary: "Send us your CV",
   },
@@ -45,7 +45,7 @@ export const careers = {
       {
         icon: "pin",
         title: "Built here, for here",
-        body: "We're based in Maitama, in the heart of Abuja, solving a problem our own team lived with at bus stops.",
+        body: "We're a Nigerian team, solving a problem we lived with ourselves at bus stops.",
       },
       {
         icon: "shieldCheck",
@@ -77,7 +77,7 @@ export const careers = {
       {
         icon: "briefcase",
         title: "Growth & partnerships",
-        body: "Bring WeMoove to more people and businesses across Abuja, and build the partnerships that help us grow.",
+        body: "Bring WeMoove to more people and businesses across Nigeria, and build the partnerships that help us grow.",
       },
     ] satisfies Card[],
   },

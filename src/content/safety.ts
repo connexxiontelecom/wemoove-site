@@ -193,7 +193,7 @@ export const safetyPassengers: SafetyPageContent = {
 
   cta: {
     title: "Ride with peace of mind.",
-    body: "Download WeMoove and ride Solo or Shared across Abuja.",
+    body: "Download WeMoove and ride Solo or Shared, wherever you're headed.",
   },
 };
 
@@ -303,7 +303,7 @@ export const safetyDrivers: SafetyPageContent = {
 
   cta: {
     title: "Drive with peace of mind.",
-    body: "Sign up in the app and start driving with WeMoove in Abuja.",
+    body: "Sign up in the app and start driving with WeMoove.",
     link: { label: "How to start driving", href: "/drive" },
   },
 };

@@ -8,12 +8,12 @@ export const about = {
   pageName: "About WeMoove",
   meta: {
     description:
-      "Why we built WeMoove: safer, more convenient ride sharing for commuters in Nigeria. Meet the team at Connexxion Telecom in Maitama, Abuja.",
+      "Why we built WeMoove: safer, more convenient ride sharing for commuters in Nigeria. Meet the team at Connexxion Telecom.",
   },
 
   hero: {
     eyebrow: "About WeMoove",
-    title: "Built in Abuja, for the way Abuja moves.",
+    title: "Built in Nigeria, for the way Nigeria moves.",
     body: "WeMoove started with a simple question: why is getting from A to B so stressful, and so risky? So we built a ride app where you always know who is in the car.",
     photos: [
       {
@@ -22,14 +22,14 @@ export const about = {
       },
       {
         src: "/assets/img/services/standard.jpg",
-        alt: "A WeMoove driver in a silver Toyota Corolla on a tree-lined street in Abuja",
+        alt: "A WeMoove driver in a silver Toyota Corolla on a tree-lined street",
       },
       {
         src: "/assets/img/services/bike-delivery-v3.jpg",
         alt: "A WeMoove rider in an amber WeMoove vest and helmet on a delivery motorbike",
       },
     ],
-    badge: { title: "Made in Maitama", body: "Abuja, Nigeria" },
+    badge: { title: "Made in Nigeria", body: "By Connexxion Telecom" },
   },
 
   story: {
@@ -92,7 +92,7 @@ export const about = {
   company: {
     eyebrow: "Who owns WeMoove?",
     title: "Owned and operated by Connexxion Telecom.",
-    body: "We are a team of driven, innovative and result-oriented specialists with the passion and skills to run the best ride sharing service in Nigeria. Our office in Maitama, in the heart of Abuja, is your home office for partnerships and deals.",
+    body: "We are a team of driven, innovative and result-oriented specialists with the passion and skills to run the best ride sharing service in Nigeria. Our office in Maitama, Abuja is the place to talk partnerships and deals.",
     addressLabel: "Visit us",
     landmark: "Close to the Inspector General of Police's house",
     partnerLabel: "Partner with us",
@@ -101,6 +101,6 @@ export const about = {
 
   cta: {
     title: "Come move with us.",
-    body: "Download WeMoove and ride Solo or Shared across Abuja.",
+    body: "Download WeMoove and ride Solo or Shared, wherever you're headed.",
   },
 } as const;
