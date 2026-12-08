@@ -1,5 +1,6 @@
 "use client";
 
+import { GetAppLink } from "@/components/ui/GetAppLink";
 import { AnimatePresence, m } from "framer-motion";
 import { useReducedMotion } from "@/lib/motion";
 import { useRef, useState, type KeyboardEvent } from "react";
@@ -131,13 +132,10 @@ export function MoreWays() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="#download"
-                  className="mt-6 inline-flex min-h-11 items-center self-start rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]"
-                >
+                <GetAppLink className="mt-6 inline-flex min-h-11 items-center self-start rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]">
                   {moreWays.cta}
                   <span className="sr-only"> to book {service.name}</span>
-                </a>
+                </GetAppLink>
               </m.div>
             </AnimatePresence>
           </div>

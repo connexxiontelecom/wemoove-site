@@ -1,5 +1,6 @@
 "use client";
 
+import { GetAppLink } from "@/components/ui/GetAppLink";
 import { AnimatePresence, m } from "framer-motion";
 import { useEffect, useState } from "react";
 import { home } from "@/content/home";
@@ -42,12 +43,9 @@ export function MobileGetAppBar() {
           transition={{ type: "tween", duration: 0.25 }}
           className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur md:hidden"
         >
-          <a
-            href="#download"
-            className="flex min-h-12 w-full items-center justify-center rounded-full bg-brand font-bold text-ink"
-          >
+          <GetAppLink className="flex min-h-12 w-full items-center justify-center rounded-full bg-brand font-bold text-ink">
             {home.download.stickyCta}
-          </a>
+          </GetAppLink>
         </m.div>
       )}
     </AnimatePresence>

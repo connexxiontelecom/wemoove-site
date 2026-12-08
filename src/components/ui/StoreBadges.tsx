@@ -29,17 +29,17 @@ export function StoreBadges({ tone = "light", className = "" }: StoreBadgesProps
   const { appStore, playStore } = site.stores;
   return (
     <div className={`flex flex-wrap gap-3 ${className}`}>
-      <a href={playStore} className={`${base} ${styles[tone].primary}`}>
+      <a target="_blank" rel="noopener noreferrer" href={playStore} className={`${base} ${styles[tone].primary}`}>
         <Icon name="googlePlay" />
         <span>
-          <span className="sr-only">Get it on </span>Google Play
+          <span className="sr-only">Get it on </span>Google Play<span className="sr-only"> (opens in a new tab)</span>
         </span>
       </a>
       {appStore ? (
-        <a href={appStore} className={`${base} ${styles[tone].secondary}`}>
+        <a target="_blank" rel="noopener noreferrer" href={appStore} className={`${base} ${styles[tone].secondary}`}>
           <Icon name="apple" />
           <span>
-            <span className="sr-only">Download on the </span>App Store
+            <span className="sr-only">Download on the </span>App Store<span className="sr-only"> (opens in a new tab)</span>
           </span>
         </a>
       ) : (
