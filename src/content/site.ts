@@ -43,7 +43,7 @@ export const site = {
   social: [
     { label: "WeMoove on X", href: null, icon: "x" }, // Add the X profile URL when available
     { label: "WeMoove on Facebook", href: null, icon: "facebook" }, // Add the Facebook page URL when available
-    { label: "WeMoove on Instagram", href: "https://www.instagram.com/wemoove_cnx/", icon: "instagram" },
+    { label: "WeMoove on Instagram", href: "https://www.instagram.com/wemoove.inc/", icon: "instagram" },
   ] satisfies SocialLink[],
 
   nav: [

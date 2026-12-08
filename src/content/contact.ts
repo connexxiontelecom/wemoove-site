@@ -21,7 +21,7 @@ export const contact = {
     call: { label: "Call us", note: "Round-the-clock support" },
     email: { label: "Email us", note: "We reply as soon as we can" },
     visit: { label: "Visit us", note: "Close to the Inspector General of Police's house" },
-    instagram: { label: "Follow us", note: "@wemoove_cnx" },
+    instagram: { label: "Follow us", note: "@wemoove.inc" },
   },
 
   topics: {
