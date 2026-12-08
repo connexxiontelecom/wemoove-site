@@ -29,6 +29,9 @@ export function AboutServices() {
             >
               <Image src={item.photo} alt="" fill sizes="(min-width: 1024px) 240px, 62vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true" />
+              {"comingSoon" in item && item.comingSoon && (
+                <span className="absolute left-4 top-4 rounded-full bg-brand px-2.5 py-1 text-xs font-bold text-ink shadow-sm">Coming soon</span>
+              )}
               <p className="absolute inset-x-0 bottom-0 p-5 text-lg font-bold text-white">{item.name}</p>
             </li>
           ))}

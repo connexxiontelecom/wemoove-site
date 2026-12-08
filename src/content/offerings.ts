@@ -12,6 +12,8 @@ export type OfferingTile = {
   photoAlt: string;
   href: string;
   linkLabel: string;
+  /** Shows a "Coming soon" badge on the tile. */
+  comingSoon?: boolean;
 };
 
 export type Need = { need: string; pick: string; href: string };
@@ -28,7 +30,7 @@ export const offerings = {
   pageName: "Our Offerings",
   meta: {
     description:
-      "Everything WeMoove does: rides (Standard Solo or Shared, Premium, Executive), Drive & Earn, Bike and Truck Delivery, and what's coming next: Business and Interstate.",
+      "Everything WeMoove does: rides (Standard Solo or Shared, Premium, Executive), Drive & Earn, Bike and Truck Delivery (coming soon), and what's coming next: Business and Interstate.",
   },
 
   hero: {
@@ -62,6 +64,7 @@ export const offerings = {
     },
     {
       id: "bike",
+      comingSoon: true,
       name: "Bike Delivery",
       kicker: "Small parcels, fast",
       body: "Documents, food and small packages, picked up by a WeMoove rider and taken straight to the door.",
@@ -69,10 +72,11 @@ export const offerings = {
       photo: "/assets/img/services/bike-delivery-v3.jpg",
       photoAlt: "A WeMoove rider in an amber WeMoove vest and helmet on a delivery motorbike",
       href: "/#more-rides",
-      linkLabel: "See deliveries",
+      linkLabel: "Learn more",
     },
     {
       id: "truck",
+      comingSoon: true,
       name: "Truck Delivery",
       kicker: "Big loads, handled",
       body: "Furniture, stock and bulky items moved by truck, booked from the same app you ride with.",
@@ -80,7 +84,7 @@ export const offerings = {
       photo: "/assets/img/services/truck-delivery-v3.jpg",
       photoAlt: "A WeMoove truck with a worker in a WeMoove vest carrying a parcel to the door",
       href: "/#more-rides",
-      linkLabel: "See deliveries",
+      linkLabel: "Learn more",
     },
   ] satisfies OfferingTile[],
 
@@ -92,8 +96,8 @@ export const offerings = {
       { need: "Get somewhere fast, on my own", pick: "Standard · Solo", href: "/ride" },
       { need: "Ride in a comfier car on an everyday trip", pick: "Premium", href: "/ride" },
       { need: "Arrive in style for a meeting or event", pick: "Executive", href: "/ride" },
-      { need: "Send documents or a small parcel", pick: "Bike Delivery", href: "/#more-rides" },
-      { need: "Move furniture or bulky items", pick: "Truck Delivery", href: "/#more-rides" },
+      { need: "Send documents or a small parcel", pick: "Bike Delivery · coming soon", href: "/#more-rides" },
+      { need: "Move furniture or bulky items", pick: "Truck Delivery · coming soon", href: "/#more-rides" },
       { need: "Earn money with my car", pick: "Drive & Earn", href: "/drive" },
     ] satisfies Need[],
   },

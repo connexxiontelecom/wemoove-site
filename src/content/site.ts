@@ -80,7 +80,7 @@ export const site = {
         items: [
           { label: "Ride", href: "/ride" },
           { label: "Drive & Earn", href: "/drive" },
-          { label: "Deliveries", href: "/#more-rides" },
+          { label: "Deliveries", comingSoon: true },
           { label: "Interstate", comingSoon: true },
         ],
       },

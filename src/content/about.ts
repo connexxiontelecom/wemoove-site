@@ -84,8 +84,8 @@ export const about = {
       { name: "Standard", photo: "/assets/img/services/standard.jpg" },
       { name: "Executive", photo: "/assets/img/services/executive.jpg" },
       { name: "Premium", photo: "/assets/img/services/premium.jpg" },
-      { name: "Bike Delivery", photo: "/assets/img/services/bike-delivery-v3.jpg" },
-      { name: "Truck Delivery", photo: "/assets/img/services/truck-delivery-v3.jpg" },
+      { name: "Bike Delivery", photo: "/assets/img/services/bike-delivery-v3.jpg", comingSoon: true },
+      { name: "Truck Delivery", photo: "/assets/img/services/truck-delivery-v3.jpg", comingSoon: true },
     ],
   },
 

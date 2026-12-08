@@ -23,6 +23,8 @@ export type MoreWayService = {
   photo: string | null;
   /** Describes the photo for screen readers. */
   photoAlt?: string;
+  /** Not bookable yet: shows "Coming soon" instead of the Get the app button. */
+  comingSoon?: boolean;
 };
 export type VersusRow = { id: string; label: string; solo: string; shared: string };
 export type RideMoment = {
@@ -230,8 +232,10 @@ export const home = {
   moreWays: {
     eyebrow: "More ways to move",
     title: "One app for every trip, and every parcel.",
-    body: "From everyday rides to a little extra comfort, WeMoove gets you there, and gets your things across town too.",
+    body: "From everyday rides to a little extra comfort, WeMoove gets you there, and soon gets your things across town too.",
     cta: "Get the app",
+    comingSoonLabel: "Coming soon",
+    comingSoonNote: "Not available to book yet. Get the app and we'll let you know when it launches.",
     comingNext: {
       label: "Coming next",
       title: "WeMoove Interstate",
@@ -280,6 +284,7 @@ export const home = {
       {
         id: "bike",
         name: "Bike Delivery",
+        comingSoon: true,
         kind: "Delivery",
         icon: "bike",
         short: "Small parcels, fast",
@@ -293,6 +298,7 @@ export const home = {
       {
         id: "truck",
         name: "Truck Delivery",
+        comingSoon: true,
         kind: "Delivery",
         icon: "truck",
         short: "Big loads, handled",

@@ -2,7 +2,7 @@
 
 import { AnimatePresence, m } from "framer-motion";
 import { useReducedMotion } from "@/lib/motion";
-import { useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { ServiceVisual } from "@/components/home/ServiceVisual";
 import { Icon } from "@/components/ui/Icon";
 import { home } from "@/content/home";
@@ -15,6 +15,13 @@ export function MoreWays() {
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const tabList = useRef<HTMLDivElement>(null);
   const service = moreWays.services[active];
+
+  // Load every service photo in the background once the page is up, so switching tabs is instant.
+  useEffect(() => {
+    const load = () => moreWays.services.forEach((s) => { if (s.photo) new Image().src = s.photo; });
+    if (document.readyState === "complete") load();
+    else { window.addEventListener("load", load, { once: true }); return () => window.removeEventListener("load", load); }
+  }, []);
 
   // Select a service and, on mobile, scroll the tab row so it is visible (never scrolls the page).
   const select = (i: number) => {
@@ -87,7 +94,14 @@ export function MoreWays() {
                     <Icon name={s.icon} className="h-6 w-6" />
                   </span>
                   <span className="pr-2">
-                    <span className="block whitespace-nowrap text-lg font-bold">{s.name}</span>
+                    <span className="flex items-center gap-2 whitespace-nowrap text-lg font-bold">
+                      {s.name}
+                      {s.comingSoon && (
+                        <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${selected ? "bg-brand text-ink" : "bg-brand/25 text-ink"}`}>
+                          {moreWays.comingSoonLabel}
+                        </span>
+                      )}
+                    </span>
                     <span className={`block whitespace-nowrap text-sm ${selected ? "text-white/75" : "text-muted"}`}>{s.short}</span>
                   </span>
                 </button>
@@ -106,8 +120,11 @@ export function MoreWays() {
           >
             <div className="relative aspect-[16/10] bg-map md:aspect-auto md:min-h-full">
               <ServiceVisual service={service} />
-              <span className="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-sm font-bold text-ink shadow-sm">
-                {service.kind}
+              <span className="absolute left-4 top-4 flex gap-2">
+                <span className="rounded-full bg-white px-3 py-1 text-sm font-bold text-ink shadow-sm">{service.kind}</span>
+                {service.comingSoon && (
+                  <span className="rounded-full bg-brand px-3 py-1 text-sm font-bold text-ink shadow-sm">{moreWays.comingSoonLabel}</span>
+                )}
               </span>
             </div>
             <AnimatePresence mode="wait" initial={false}>
@@ -131,13 +148,20 @@ export function MoreWays() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href="#download"
-                  className="mt-6 inline-flex min-h-11 items-center self-start rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]"
-                >
-                  {moreWays.cta}
-                  <span className="sr-only"> to book {service.name}</span>
-                </a>
+                {service.comingSoon ? (
+                  <p className="mt-6 flex items-start gap-3 rounded-2xl bg-brand/15 p-4 text-sm font-semibold">
+                    <span className="shrink-0 rounded-full bg-brand px-2.5 py-0.5 text-xs font-bold">{moreWays.comingSoonLabel}</span>
+                    {moreWays.comingSoonNote}
+                  </p>
+                ) : (
+                  <a
+                    href="#download"
+                    className="mt-6 inline-flex min-h-11 items-center self-start rounded-full bg-ink px-6 font-semibold text-white transition-[background-color,scale] hover:bg-night active:scale-[0.97]"
+                  >
+                    {moreWays.cta}
+                    <span className="sr-only"> to book {service.name}</span>
+                  </a>
+                )}
               </m.div>
             </AnimatePresence>
           </div>

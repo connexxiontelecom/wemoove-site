@@ -19,11 +19,15 @@ export function OfferingTileCard({ tile, large = false, className = "" }: Offeri
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-ink from-30% via-ink/80 to-ink/10" aria-hidden="true" />
 
+      {tile.comingSoon && (
+        <span className="absolute left-5 top-5 rounded-full bg-brand px-3 py-1 text-sm font-bold text-ink shadow-sm">Coming soon</span>
+      )}
       <div className="flex flex-1 flex-col justify-end p-6 text-white sm:p-7">
         <p className={`text-sm font-bold text-brand ${large ? "" : "lg:hidden"}`}>{tile.kicker}</p>
         <h2 className={`mt-1 font-extrabold tracking-tight ${large ? "text-3xl md:text-4xl" : "text-2xl"}`}>
           <SectionLink href={tile.href} className="after:absolute after:inset-0 focus-visible:outline-none">
             {tile.name}
+            {tile.comingSoon && <span className="sr-only"> (coming soon)</span>}
           </SectionLink>
         </h2>
         <p className={`mt-2 text-white/85 ${large ? "max-w-md text-lg" : ""}`}>{tile.body}</p>
