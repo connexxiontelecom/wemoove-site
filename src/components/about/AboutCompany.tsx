@@ -30,7 +30,7 @@ export function AboutCompany() {
 
         <div data-reveal="right" className="overflow-hidden rounded-3xl border border-line bg-paper">
           <div className="flex items-center gap-4 bg-brand p-6">
-            <Image src="/brand/03_Icon/WeMoove_Icon_Color.svg" alt="" width={56} height={56} unoptimized className="h-14 w-14 rounded-2xl bg-white p-1.5" />
+            <Image src="/brand/new/WeMoove_Mark.png" alt="" width={160} height={160} unoptimized className="h-14 w-14 rounded-2xl bg-white p-1.5" />
             <p>
               <span className="block text-lg font-extrabold">{site.name}</span>
               <span className="block text-sm font-semibold text-ink/80">by {site.company}</span>

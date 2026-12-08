@@ -38,15 +38,16 @@ used by Vercel and by any host with Node 20.9+.
 
 ## Brand assets
 
-The full WeMoove logo kit lives in `public/brand/` (SVG and PNG for every version).
-Which version to use:
+The WeMoove logo lives in `public/brand/new/`. Only the primary PNG was supplied; the others are made
+from it.
 
-| Background | Use |
+| Use | File |
 |---|---|
-| White / light | `01_Logo/Horizontal/WeMoove_Logo_Horizontal_Color.svg` (navbar) |
-| Dark | `01_Logo/Horizontal/WeMoove_Logo_Horizontal_Reversed.svg` (footer) |
-| Amber, or one-colour print | `..._Black` versions |
-| Small square spaces | `03_Icon/` (the pin) |
+| White / light backgrounds (navbar) | `WeMoove_Logo_Primary.png` |
+| Dark backgrounds (footer) | `WeMoove_Logo_Primary_Reversed.png` (text turned white) |
+| Amber, or one-colour print | `WeMoove_Logo_Primary_Black.png` |
+| Small square spaces | `WeMoove_Mark.png` (the "W" mark) |
 
-The browser tab icon (`src/app/icon.svg`), home-screen icon (`src/app/apple-icon.png`) and
-link-preview image (`src/app/opengraph-image.png`) are copies from this kit.
+The browser tab icon (`src/app/icon.png`), home-screen icon (`src/app/apple-icon.png`) and
+link-preview image (`src/app/opengraph-image.png`) are made from the same file. Replace them all if a
+higher-resolution or SVG logo arrives.

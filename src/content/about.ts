@@ -25,7 +25,7 @@ export const about = {
         alt: "A WeMoove driver in a silver Toyota Corolla on a tree-lined street in Abuja",
       },
       {
-        src: "/assets/img/services/bike-delivery-v2.jpg",
+        src: "/assets/img/services/bike-delivery-v3.jpg",
         alt: "A WeMoove rider in an amber WeMoove vest and helmet on a delivery motorbike",
       },
     ],
@@ -84,8 +84,8 @@ export const about = {
       { name: "Standard", photo: "/assets/img/services/standard.jpg" },
       { name: "Executive", photo: "/assets/img/services/executive.jpg" },
       { name: "Premium", photo: "/assets/img/services/premium.jpg" },
-      { name: "Bike Delivery", photo: "/assets/img/services/bike-delivery-v2.jpg" },
-      { name: "Truck Delivery", photo: "/assets/img/services/truck-delivery-v2.jpg" },
+      { name: "Bike Delivery", photo: "/assets/img/services/bike-delivery-v3.jpg" },
+      { name: "Truck Delivery", photo: "/assets/img/services/truck-delivery-v3.jpg" },
     ],
   },
 
