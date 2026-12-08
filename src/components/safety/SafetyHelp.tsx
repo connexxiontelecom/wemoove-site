@@ -46,7 +46,6 @@ export function SafetyHelp({ content }: { content: SafetyPageContent }) {
             </a>
           </div>
           <p className="mt-6 text-sm text-muted">
-            {site.contact.phones.map((p) => p.label).join(" · ")} ·{" "}
             {site.contact.email}
           </p>
         </div>
