@@ -64,10 +64,12 @@ export function AboutCompany() {
                 <Icon name="phone" className="h-5 w-5" />
                 <span className="sr-only">Phone</span>
               </dt>
-              <dd className="flex items-center">
-                <a href={site.contact.phoneHref} className="font-bold underline-offset-4 hover:underline">
-                  {site.contact.phone}
-                </a>
+              <dd className="flex flex-col justify-center">
+                {site.contact.phones.map((p) => (
+                  <a key={p.href} href={p.href} className="font-bold underline-offset-4 hover:underline">
+                    {p.label}
+                  </a>
+                ))}
               </dd>
             </div>
           </dl>

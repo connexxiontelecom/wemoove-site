@@ -5,7 +5,9 @@ import { Icon } from "@/components/ui/Icon";
 import { site } from "@/content/site";
 
 /** Only accounts that exist (href set in site.ts). */
-const socialLinks = site.social.flatMap((s) => (s.href ? [{ ...s, href: s.href }] : []));
+const socialLinks = site.social.flatMap((s) =>
+  s.href ? [{ ...s, href: s.href }] : [],
+);
 
 const linkClass = "inline-flex min-h-11 items-center hover:text-white";
 
@@ -15,12 +17,23 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 lg:px-8">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-12">
           <div className="col-span-2 lg:col-span-3">
-            <Image src="/brand/new/WeMoove_Logo_Primary_Reversed.png" alt="WeMoove" width={480} height={84} unoptimized className="h-9 w-auto" />
+            <Image
+              src="/brand/new/WeMoove_Logo_Primary_Reversed.png"
+              alt="WeMoove"
+              width={480}
+              height={84}
+              unoptimized
+              className="h-9 w-auto"
+            />
             <p className="mt-4 max-w-xs">{site.footer.blurb}</p>
           </div>
 
           {site.footer.columns.map((col) => (
-            <nav key={col.title} aria-label={col.title} className="lg:col-span-2">
+            <nav
+              key={col.title}
+              aria-label={col.title}
+              className="lg:col-span-2"
+            >
               <h2 className="mb-2 font-bold text-white">{col.title}</h2>
               <ul>
                 {col.items.map((item) => (
@@ -55,13 +68,20 @@ export function Footer() {
             <h2 className="mb-2 font-bold text-white">Contact</h2>
             <address className="not-italic">
               <p className="py-2">{site.contact.address}</p>
-              <a href={`mailto:${site.contact.email}`} className={`${linkClass} break-all`}>
+              <a
+                href={`mailto:${site.contact.email}`}
+                className={`${linkClass} break-all`}
+              >
                 {site.contact.email}
               </a>
-              <br />
-              <a href={site.contact.phoneHref} className={linkClass}>
-                {site.contact.phone}
-              </a>
+              {site.contact.phones.map((p) => (
+                <span key={p.href}>
+                  <br />
+                  <a href={p.href} className={linkClass}>
+                    {p.label}
+                  </a>
+                </span>
+              ))}
             </address>
           </div>
         </div>

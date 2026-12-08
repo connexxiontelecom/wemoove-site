@@ -27,8 +27,11 @@ export const site = {
   contact: {
     address: "No. 2A Iller Crescent, Maitama, Abuja.",
     email: EMAIL,
-    phone: "+234 (0) 916 159 0000",
-    phoneHref: "tel:+2349161590000",
+    /** Shown everywhere a phone number appears, in this order. */
+    phones: [
+      { label: "+234 816 341 6011", href: "tel:+2348163416011" },
+      { label: "+234 916 124 0000", href: "tel:+2349161240000" },
+    ],
   },
 
   stores: {

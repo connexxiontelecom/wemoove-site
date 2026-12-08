@@ -193,12 +193,11 @@ export function Navbar() {
               >
                 {site.contact.email}
               </a>
-              <a
-                href={site.contact.phoneHref}
-                className="flex min-h-11 items-center"
-              >
-                {site.contact.phone}
-              </a>
+              {site.contact.phones.map((p) => (
+                <a key={p.href} href={p.href} className="flex min-h-11 items-center">
+                  {p.label}
+                </a>
+              ))}
             </div>
             <ul className="mt-4 flex gap-2">
               {socialLinks.map((s) => (

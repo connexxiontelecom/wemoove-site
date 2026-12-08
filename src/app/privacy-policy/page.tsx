@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
               {site.contact.email}
             </a>
             <br />
-            Phone: {site.contact.phone}
+            Phone: {site.contact.phones.map((p) => p.label).join(" or ")}
           </address>
         </section>
       </article>
