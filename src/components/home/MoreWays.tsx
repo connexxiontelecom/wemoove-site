@@ -120,11 +120,8 @@ export function MoreWays() {
           >
             <div className="relative aspect-[16/10] bg-map md:aspect-auto md:min-h-full">
               <ServiceVisual service={service} />
-              <span className="absolute left-4 top-4 flex gap-2">
-                <span className="rounded-full bg-white px-3 py-1 text-sm font-bold text-ink shadow-sm">{service.kind}</span>
-                {service.comingSoon && (
-                  <span className="rounded-full bg-brand px-3 py-1 text-sm font-bold text-ink shadow-sm">{moreWays.comingSoonLabel}</span>
-                )}
+              <span className="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-sm font-bold text-ink shadow-sm">
+                {service.kind}
               </span>
             </div>
             <AnimatePresence mode="wait" initial={false}>
@@ -149,10 +146,7 @@ export function MoreWays() {
                   ))}
                 </ul>
                 {service.comingSoon ? (
-                  <p className="mt-6 flex items-start gap-3 rounded-2xl bg-brand/15 p-4 text-sm font-semibold">
-                    <span className="shrink-0 rounded-full bg-brand px-2.5 py-0.5 text-xs font-bold">{moreWays.comingSoonLabel}</span>
-                    {moreWays.comingSoonNote}
-                  </p>
+                  <p className="mt-6 text-sm text-muted">{moreWays.comingSoonNote}</p>
                 ) : (
                   <a
                     href="#download"
