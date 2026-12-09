@@ -11,7 +11,7 @@ export type FooterItem = { label: string; href?: string; comingSoon?: boolean };
 /** `href: null` hides the icon until the account exists. */
 export type SocialLink = { label: string; href: string | null; icon: IconName };
 
-const EMAIL = "info@connexxiontelecom.com";
+const EMAIL = "info@wemooveinc.com";
 
 export const site = {
   name: "WeMoove",
